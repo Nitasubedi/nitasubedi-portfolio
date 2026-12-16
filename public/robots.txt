@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nitasubedi.vercel.app/sitemap.xml
